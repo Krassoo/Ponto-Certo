@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponto Certo - Guia de Documentação</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #333;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section h2 {
+            color: #1e3c72;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #ff6b35;
+        }
+        .doc-card {
+            background: #f9f9f9;
+            border-left: 4px solid #ff6b35;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        .doc-card:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            background: #fff5f0;
+        }
+        .doc-card h3 {
+            color: #1e3c72;
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+        .doc-card p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        .doc-card .badge {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            padding: 4px 10px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-top: 10px;
+        }
+        .quick-start {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+        }
+        .quick-start h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+        .command {
+            background: #f5f5f5;
+            border-radius: 4px;
+            padding: 15px;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9rem;
+            overflow-x: auto;
+            color: #333;
+        }
+        .command.terminal {
+            background: #1e1e1e;
+            color: #00ff00;
+            border: 1px solid #333;
+        }
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .tech-item {
+            background: white;
+            border: 2px solid #e0e0e0;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .tech-item h4 {
+            color: #1e3c72;
+            margin-bottom: 8px;
+        }
+        .tech-item p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        .footer {
+            background: #f0f0f0;
+            padding: 20px 40px;
+            text-align: center;
+            color: #999;
+            font-size: 0.9rem;
+            border-top: 1px solid #e0e0e0;
+        }
+        a {
+            color: #ff6b35;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>◆ PONTO CERTO</h1>
+            <p>Documentação do Projeto - Website Imobiliário</p>
+        </div>
+
+        <div class="content">
+            <div class="quick-start">
+                <h3>⚡ Quickstart (2 minutos)</h3>
+                <p>Se quer começar agora, escolha seu sistema operacional:</p>
+                <p><strong>Windows:</strong></p>
+                <div class="command terminal">.\setup.ps1</div>
+                <div class="command terminal">.\start.bat</div>
+                <p style="margin-top: 15px;"><strong>Linux/Mac:</strong></p>
+                <div class="command terminal">chmod +x setup.sh && ./setup.sh</div>
+                <div class="command terminal">./start.sh</div>
+                <p style="margin-top: 15px;">Seu site estará em: <strong>http://localhost:5173</strong></p>
+            </div>
+
+            <div class="section">
+                <h2>📚 Documentação</h2>
+                <p style="margin-bottom: 20px;">Leia os guias de acordo com sua necessidade:</p>
+
+                <div class="doc-card">
+                    <h3>🚀 QUICK_START.md</h3>
+                    <p>Comece aqui! Guia rápido de 5 minutos com instruções passo a passo para rodar o projeto localmente.</p>
+                    <span class="badge">Leitura: 5 min</span>
+                </div>
+
+                <div class="doc-card">
+                    <h3>📖 README.md</h3>
+                    <p>Documentação técnica completa. Estrutura do projeto, endpoints da API, tecnologias, como fazer build para produção e muito mais.</p>
+                    <span class="badge">Leitura: 15 min</span>
+                </div>
+
+                <div class="doc-card">
+                    <h3>📋 PROJECT_SUMMARY.md</h3>
+                    <p>Resumo executivo do que foi criado. Arquitetura, funcionalidades implementadas, checklist de deploy e notas importantes.</p>
+                    <span class="badge">Leitura: 10 min</span>
+                </div>
+
+                <div class="doc-card">
+                    <h3>📈 UPGRADE_GUIDE.md</h3>
+                    <p>Próximos passos para evoluir o projeto. Integração com banco de dados, autenticação, email, testes, Docker, CI/CD e muito mais!</p>
+                    <span class="badge">Leitura: 20 min</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>🛠️ Stack Tecnológico</h2>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <h4>⚛️ Frontend</h4>
+                        <p>React 18</p>
+                        <p>TypeScript</p>
+                        <p>Vite</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>🟩 Backend</h4>
+                        <p>Node.js</p>
+                        <p>Express</p>
+                        <p>TypeScript</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>💾 Database</h4>
+                        <p>Em memória (atual)</p>
+                        <p>MongoDB (próx.)</p>
+                        <p>PostgreSQL (próx.)</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>🔐 Auth</h4>
+                        <p>JWT (ready)</p>
+                        <p>bcryptjs (ready)</p>
+                        <p>Middleware (ready)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>📁 Estrutura de Pastas</h2>
+                <div class="command" style="white-space: pre-wrap;">
+PONTO CERTO/
+├── frontend/          # React + Vite + TypeScript
+├── backend/           # Express + TypeScript
+├── QUICK_START.md     # 📍 Comece aqui!
+├── README.md          # Documentação técnica
+├── PROJECT_SUMMARY.md # Resumo do projeto
+├── UPGRADE_GUIDE.md   # Próximas melhorias
+├── setup.bat/ps1/sh   # Scripts de instalação
+└── start.bat/sh       # Scripts para iniciar
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>🎯 Funcionalidades Principais</h2>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div>
+                        <h3 style="color: #1e3c72; margin-bottom: 10px;">✅ Frontend</h3>
+                        <ul style="line-height: 2;">
+                            <li>Navbar responsiva</li>
+                            <li>Hero section</li>
+                            <li>Catálogo de imóveis</li>
+                            <li>Formulário de contato</li>
+                            <li>Footer com redes sociais</li>
+                            <li>Animações suaves</li>
+                            <li>Mobile-first design</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 style="color: #1e3c72; margin-bottom: 10px;">✅ Backend</h3>
+                        <ul style="line-height: 2;">
+                            <li>API REST completa</li>
+                            <li>CORS configurado</li>
+                            <li>Validação de dados</li>
+                            <li>5 imóveis de teste</li>
+                            <li>Sistema de contato</li>
+                            <li>Health check</li>
+                            <li>Tipagem TypeScript</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>🌐 URLs Importantes</h2>
+                <table style="width: 100%; border-collapse: collapse;">
+                    <tr style="background: #f9f9f9;">
+                        <td style="padding: 12px; border-bottom: 1px solid #e0e0e0;"><strong>Frontend</strong></td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e0e0e0;">http://localhost:5173</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px; border-bottom: 1px solid #e0e0e0;"><strong>Backend</strong></td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e0e0e0;">http://localhost:3000</td>
+                    </tr>
+                    <tr style="background: #f9f9f9;">
+                        <td style="padding: 12px; border-bottom: 1px solid #e0e0e0;"><strong>API Health</strong></td>
+                        <td style="padding: 12px; border-bottom: 1px solid #e0e0e0;">http://localhost:3000/api/health</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 12px;"><strong>API Imóveis</strong></td>
+                        <td style="padding: 12px;">http://localhost:3000/api/properties</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="section" style="background: #f0f0f0; padding: 20px; border-radius: 5px;">
+                <h2 style="margin-bottom: 15px;">❓ Dúvidas Frequentes</h2>
+                <p><strong>Como instalar as dependências?</strong><br>
+                Rode o script <code>setup.bat</code> (Windows) ou <code>setup.sh</code> (Linux/Mac)</p>
+                
+                <p style="margin-top: 15px;"><strong>Como iniciar o projeto?</strong><br>
+                Use <code>start.bat</code> (Windows) ou <code>start.sh</code> (Linux/Mac)</p>
+                
+                <p style="margin-top: 15px;"><strong>Como fazer deploy?</strong><br>
+                Consulte o README.md seção "Build para Produção"</p>
+                
+                <p style="margin-top: 15px;"><strong>Posso adicionar um banco de dados?</strong><br>
+                Sim! Veja o UPGRADE_GUIDE.md para instruções de MongoDB/PostgreSQL</p>
+            </div>
+
+        </div>
+
+        <div class="footer">
+            <p>Ponto Certo - Imobiliária Comercial | Website Profissional em React + Node.js | 2026</p>
+            <p style="margin-top: 10px;">Para mais detalhes, consulte a documentação em Markdown nos arquivos do projeto.</p>
+        </div>
+    </div>
+</body>
+</html>
